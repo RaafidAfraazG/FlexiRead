@@ -72,12 +72,12 @@
             <div class="slider-container">
               <div class="slider-header">
                 <span>Text Size</span>
-                <span class="slider-value">{{ settings.textSize }}px</span>
+                <span class="slider-value">{{ settings.textSize }}%</span>
               </div>
               <input
                 type="range"
-                min="12"
-                max="24"
+                min="50"
+                max="100"
                 :value="settings.textSize"
                 @input="updateSetting('textSize', Number($event.target.value))"
                 class="slider"
